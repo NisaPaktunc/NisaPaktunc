@@ -15,9 +15,7 @@
 
 <img src="music.gif" width="100%" alt="On repeat: I Will Survive by Gloria Gaynor and Someone Like You by Adele"/>
 
-<br/><br/>
-
-<img src="tools.png" width="376" alt="Python, FastAPI, TypeScript, React, PostgreSQL, Docker"/>
+<img src="toolbox.gif" width="100%" alt="Toolbox: Python, FastAPI, Gemini, React, TypeScript, PostgreSQL, Docker"/>
 
 <br/><br/>
 
