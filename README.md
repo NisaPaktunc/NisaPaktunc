@@ -13,6 +13,8 @@
 
 <img src="journey.gif" width="100%" alt="My journey: AI and Tech Academy, then 3rd place at the BAÜN Project Fair. Next stop: graduation in 2027."/>
 
+<img src="music.gif" width="100%" alt="On repeat: I Will Survive by Gloria Gaynor and Someone Like You by Adele"/>
+
 <br/><br/>
 
 <img src="tools.png" width="376" alt="Python, FastAPI, TypeScript, React, PostgreSQL, Docker"/>
