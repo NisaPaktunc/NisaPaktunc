@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="cover.gif" width="100%" alt="Pixel Nisa walks in, waves and introduces herself: Nisa Paktunç"/>
+<img src="cover-selam.gif" width="100%" alt="Pixel Nisa walks in, waves and introduces herself: Nisa Paktunç"/>
 
 <img src="about.gif" width="100%" alt="About me. Balıkesir University, Computer Engineering, 4th year. Focus: AI agents, RAG, full-stack. Open to work, graduating in 2027. 3rd place at the BAÜN Project Fair. Fueled by coffee, anime and fantasy worlds."/>
 
